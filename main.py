@@ -1,9 +1,9 @@
 import random
 while True:
  a = random.choice(["rock","paper","scissors"])
- b = input("rock paper scissors :   ")
+ b = input("rock paper scissors :   ").lower()
  while b not in ["rock", "paper", "scissors"]:
-     b = input("paper, scissors, rock")
+     b = input("paper, scissors, rock :  ").lower()
 
  print(f"computer chose: {a}")
  print(f"you chose: {b}")
@@ -19,7 +19,7 @@ while True:
  else:
      print("You lose! ha ha ha")
 
- play_again = input("play again? (y/n)")
+ play_again = input("play again? (y/n)").lower()
  if play_again != "y":
      break
 
